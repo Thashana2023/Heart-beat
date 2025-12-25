@@ -1,0 +1,8 @@
+print("hello world!")
+print("my name is Thashana")
+
+name="Thashana"
+age = "15"
+
+print("hello my name is" name)
+print("i am", age , "years old")
